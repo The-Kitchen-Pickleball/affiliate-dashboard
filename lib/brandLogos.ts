@@ -49,6 +49,7 @@ const LOGO_FILE: Record<string, string> = {
   mark: "/logos/mark.jpg",
   bodhi: "/logos/bodhi.png", // its Instagram profile picture, from the store
   wringerwear: "/logos/wringerwear.jpg",
+  pilla: "/logos/pilla.jpg", // its site logo (no Instagram found)
   pickleballcentral: "/logos/pickleballcentral.png", // site icon
   witness: "/logos/witness.png", // site icon
   stria: "/logos/stria.png", // from its Shopify Collabs brand card (not a kitchen-social partner)
